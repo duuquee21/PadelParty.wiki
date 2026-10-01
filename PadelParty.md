@@ -46,44 +46,71 @@ Al ser un juego de 2v2, se debera gestionar el espacio y la colocacion en la pis
 
 ## Features y Sistemas
 
-Feature 1: Mecánicas de Pista y "Hype Meter"
-El núcleo jugable se basa en la gestión del Hype Meter (Barra de Energía), que premia el riesgo y la espectacularidad.
+### Feature 1: Mecánicas de Pista y "Hype Meter"
+El núcleo jugable se basa en la gestión de la barra de energia, que premia el riesgo y la espectacularidad.
 
-Carga de Energía: El medidor se llena realizando peloteos largos, apurando el timing al golpear (golpes cargados) y, especialmente, devolviendo la bola tras un rebote en el cristal.
+Carga de Energía: El medidor se llena realizando peloteos largos, logrando un buen timing de golpeo y devolviendo la bola tras un rebote en el cristal.
 
-Zonas de Smash: Si el rival ejecuta un mal globo (lob) o deja la bola "vendida", aparece una marca holográfica en la pista. Si el jugador se sitúa sobre ella y tiene suficiente Hype, la cámara hace un zoom-in dinámico permitiendo ejecutar un "Súper Remate" dirigido con un objetivo en pantalla.
+Zonas de Smash: Si el rival hace un mal globo o deja la bola "vendida", aparece una marca en la pista. Si el jugador se sitúa sobre ella, la cámara hace un zoom-in dinámico permitiendo hacer un remate potente.
 
-Bloqueos y Rotura de Pala: Para defender un Súper Remate, el jugador debe hacer un Dash defensivo y pulsar el botón en el frame exacto del impacto. Un "Bloqueo Perfecto" salva el punto; un fallo en el timing resta "Durabilidad" a la pala. Si la pala se rompe, el punto se pierde automáticamente.
+Bloqueos y Rotura de Pala: Para defender un remate, el jugador debe hacer un Dash defensivo y pulsar el botón en el frame del impacto. Un bloqueo perfecto salva el punto, un fallo en el timing resta durabilidad a la pala. Si la pala se rompe, el punto se pierde automáticamente.
 
-Ayudas 3D: Para compensar la perspectiva en tercera persona, una estela predictiva holográfica se dibujará en las paredes de cristal mostrando dónde va a rebotar la bola, facilitando la lectura espacial.
+Ayudas 3D: se le ayudara al jugador con estelas que simularan hacia donde rebotara la pelota en caso de golpear en las paredes.
 
-Feature 2: Modo Torneo y Entornos Dinámicos
-La experiencia de un jugador (PVE) se estructura en una escalada de torneos arcade clásicos, donde la dificultad de la IA y el entorno van aumentando.
+### Feature 2: Modo Torneo y Entornos Dinámicos
+La experiencia de un jugador evolucionara en un sistema de torneos arcade clásicos, donde la dificultad de la IA y el entorno van aumentando.
 
-Estructura de Cuadro: Torneos de eliminación directa (Cuartos, Semifinales, Final) contra parejas controladas por la IA, que irán aplicando tácticas más complejas (subidas en bloque, hacer "la nevera").
+Estructura de Cuadro: Torneos de eliminación directa (Cuartos, Semifinales, Final) contra parejas controladas por la IA, que irán aumentando la dificultad segun avances las rondas.
 
 Jefes de Torneo: La final siempre es contra una pareja de "Bosses" que tienen Habilidades Definitivas únicas o palas trucadas.
 
-Pistas Modificadas: El entorno afecta al gameplay. Habrá pistas estándar (césped artificial), pero también pistas de hielo (donde los personajes resbalan al frenar), o pistas de neón/cemento (donde la velocidad de la bola y el rebote en la pared aumentan drásticamente).
+### Feature 3: Economía de Partido y Tienda de Palas
 
-Feature 3: Economía de Partido y Tienda de Palas
-El sistema de recompensas para mantener la rejugabilidad a largo plazo. Sustituye la antigua idea del "Garaje" por una tienda deportiva underground.
+Ganancia de Monedas: Se obtienen monedas por ganar partidos, con multiplicadores adicionales por hacer jugadas espectaculares.
 
-Ganancia de Monedas: Se obtienen monedas por ganar partidos, con multiplicadores adicionales por hacer jugadas espectaculares (ganar el punto con un Súper Remate, no recibir puntos en contra, lograr varios bloqueos perfectos).
-
-Stats de las Palas: En la tienda, el jugador podrá invertir sus monedas en comprar nuevas palas. Cada pala modifica visualmente al personaje y altera un sistema de atributos de 4 ejes:
+Stats de las Palas: En la tienda, el jugador podrá invertir sus monedas en comprar nuevas palas. Cada pala modifica un sistema de 4 atributos :
 
 Potencia: Velocidad máxima a la que sale la bola.
 
-Efecto: Capacidad para curvar la bola (Slice/Topspin) en el aire.
+Efecto: Capacidad para curvar la bola.
 
-Agilidad: Velocidad de desplazamiento y recuperación tras golpear.
+Agilidad: Velocidad de desplazamiento.
 
 Carisma: Multiplicador que hace que el Hype Meter se llene más rápido.
 
 ## Tutorializacion + Accesibilidad
 
+El juego empezara con una zona de entrenamiento, donde el oponente será un robot lanza bolas, se enseñará al jugador a usar todos los tipos de golpes, teniendo que acertar 5 golpes de cada tipo. 
+
+Una vez aprendido las mecánicas bases, empezará el tutorial de las paredes, aquí la pelota entrara en un bullet time para hacerle mas fácil al jugador el poder conectar la bola. 
+
+Por ultimo, el jugador será introducido a un partido de exhibición donde el nivel de la IA será muy bajo para que pueda ganar con comodidad. 
+
+En cuanto a la accesibilidad, el jugador dispondrá de una asistencia de golpeo, para contrarrestar la dificultad que puede causar el tipo de cámara. Si el jugador usa el botón de golpeo cerca de la trayectoria, el personaje realizara un ajuste para conectar contra la pelota.
+
 ## Objetivos usuario
 
-## Controles 
+Disfrutar de un sistema de juego arcade: Jugar partidos rápidos y divertidos donde los golpes especiales y la barra de energía le den dinamismo a las partidas.
 
+Dominar el control del espacio y las paredes: Aprender a calcular las trayectorias de la bola y los rebotes en los cristales usando la cámara en tercera persona.
+
+Progresar en el modo torneo: Ganar los diferentes partidos y fases eliminatorias contra la IA hasta completar la competición.
+
+Mejorar el equipamiento: Conseguir monedas en los partidos para comprar nuevas palas en la tienda que permitan modificar estadísticas como la potencia, el efecto o la velocidad del personaje.
+
+## Controles 
+Movimiento del personaje: Joystick izquierdo
+
+Apuntar el tiro: Joystick izquierdo 
+
+Golpe plano / Volea: Botón A 
+
+Globo (Lob): Botón Y 
+
+Cortado / Liftado: Botón X 
+
+Súper Remate : Gatillo RT  + Botón A 
+
+Bloqueo / Dash defensivo: Gatillo LT 
+
+Cambio de foco / Vista: Botón B 
