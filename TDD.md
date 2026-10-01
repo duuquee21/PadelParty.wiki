@@ -1,4 +1,4 @@
-##Objetivos técnicos
+## Objetivos técnicos
 
 Desarrollar un sistema de físicas predictivas capaz de calcular y renderizar la trayectoria de la pelota tras impactar en el cristal de la pista.
 
