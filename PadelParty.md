@@ -8,6 +8,9 @@ Cámara: Perspectiva en tercera persona elevada (estilo Mario Tennis Aces o Virt
 ## Objetivos
  Desarrollar un sistema de fisicas de pelota en Unity que permita rebotes predecibles en  las paredes de cristal, pero con toque arcade.
 
+<img width="420" height="220" alt="image" src="https://github.com/user-attachments/assets/9b0edab8-b35a-407d-a5fb-1dbd607a9622" />
+
+
 Crear un gameplay para todo tipo de jugadores como en juegos como Mario tenis donde hasta un niño puede adaptarse a la jugabilidad. Aun asi, conseguir masterizar las mecanicas dara una ventaja para ganar. 
 
 Tecnicamente sera bastante exigente crear un controlador de personaje en tercera persona fluido y una IA que entienda el posicionamiento en pareja.
