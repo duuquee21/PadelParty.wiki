@@ -30,7 +30,7 @@ Bucles (Loops): uso de for y foreach para recorrer arrays de jugadores o palas.
 
 Clases y Structs: Usaremos clases heredadas de MonoBehaviour para los scripts principales del juego, y structs para agrupar bloques de datos simples que no necesitan ejecutar código, como las estadísticas numéricas de cada pala en la tienda. 
 
-##Librerias externas
+## Librerias externas
 
 Por determinar
 
